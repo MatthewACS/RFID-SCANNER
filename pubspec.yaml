@@ -1,0 +1,61 @@
+name: rfid_scanner_app
+description: A professional RFID scanner app for Zebra RFID scanners
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.18.1
+
+  # Zebra RFID SDK (local wrapper)
+
+  # State management
+  flutter_riverpod: ^2.3.6
+  riverpod_annotation: ^2.1.3
+  hooks_riverpod: ^2.3.6
+
+  # Database
+  sqflite: ^2.3.0
+  path: ^1.8.3
+  path_provider: ^2.1.1
+
+  # ORM
+  floor: ^1.4.2
+
+  # UI/UX
+  material_symbols_icons: ^4.2767
+  flutter_staggered_grid_view: ^0.7.0
+  pull_to_refresh_flutter3: ^2.0.0
+  animated_text_kit: ^4.2.2
+  lottie: ^2.7.0
+
+  # Permissions
+  permission_handler: ^11.1.0
+  flutter_bluetooth_serial: ^0.4.0
+
+  # Utilities
+  logger: ^2.0.2+1
+  equatable: ^2.0.5
+  uuid: ^4.2.2
+  flutter_slidable: ^3.0.1
+  share_plus: ^7.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+  build_runner: ^2.4.6
+  riverpod_generator: ^2.2.6
+  floor_generator: ^1.4.2
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
+    - assets/animations/
+    - assets/images/
